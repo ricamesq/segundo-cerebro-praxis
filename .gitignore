@@ -1,0 +1,26 @@
+# Build artifacts
+_build/*.docx
+_build/*.pdf
+_build/*.epub
+_build/*.html
+
+# Obsidian (caso o livrinho seja aberto como vault)
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Dados privados (vault do leitor — NUNCA commitado)
+exemplos/_dados_privados/
